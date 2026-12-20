@@ -76,7 +76,7 @@ main section img { transition: transform .85s cubic-bezier(.23,1,.32,1); }
 main section .group:hover img, main section .group:focus-visible img { transform: scale(1.07); }
 :focus-visible { outline: 2px solid #a48660; outline-offset: 4px; }
 
-.nav-link { position: relative; font-size: .75rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.nav-link { position: relative; font-size: .95rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
 .nav-link::after { content: ""; position: absolute; left: 0; bottom: -5px; height: 1px; width: 100%; background: #907451; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
 .nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }
 
@@ -245,7 +245,7 @@ nav .nav-link { font-family:var(--font-body); }
  .social-rail { right:8px; bottom:8px; flex-direction:row; gap:3px; padding:4px; }
 }
 
-.consultation-nav-button { align-items:center; justify-content:center; border-radius:100px; background:#a58a67; color:#171912; padding:13px 22px; font-size:.78rem; font-weight:700; letter-spacing:.035em; border:1px solid #cbb492; box-shadow:0 3px 14px #25272326; transition:background .3s,transform .3s,box-shadow .3s; }
+.consultation-nav-button { align-items:center; justify-content:center; border-radius:100px; background:#a58a67; color:#171912; padding:13px 22px; font-size:.9rem; font-weight:700; letter-spacing:.035em; border:1px solid #cbb492; box-shadow:0 3px 14px #25272326; transition:background .3s,transform .3s,box-shadow .3s; }
 .consultation-nav-button:hover { background:#cbb492; transform:translateY(-2px); box-shadow:0 6px 18px #25272335; }
 
 /* Readable labels over light interior photography */
@@ -577,4 +577,11 @@ nav .nav-link { font-family:var(--font-body); }
  .is-pinned .filmstrip-heading h2 { font-size:clamp(2.6rem,7vh,5rem); }
  .is-pinned .filmstrip-wordmark { margin-top:8px; }
  .is-pinned .filmstrip-wordmark > div { font-size:clamp(3.5rem,13vh,8rem); }
+}
+
+@media(min-width:1024px) {
+ .site-navigation .nav-link { letter-spacing:.06em; }
+}
+@media(max-width:767px) {
+ .site-navigation .consultation-nav-button { font-size:.85rem; }
 }
