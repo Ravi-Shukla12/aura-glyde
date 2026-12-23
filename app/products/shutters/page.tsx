@@ -11,8 +11,8 @@ export default function ShuttersPage() {
       category={{
         name: "Window Shutters",
         description: "Architectural presence with lasting substance.",
-        image: "/images/image_2.jpg",
-        heroImage: "/images/image_2.jpg",
+        image: "/images/hd/window-4.webp",
+        heroImage: "/images/hd/window-4.webp",
       }}
       features={[
         { title: "Custom Craftsmanship", description: "Handcrafted shutters made from sustainably sourced materials." },

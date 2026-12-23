@@ -13,7 +13,7 @@ export default function ExpandingGallery({items}:{items:readonly GalleryItem[]})
  animate={{flexGrow:active===i?5:1}}
  transition={{flexGrow:{duration:reduced?0:0.7,ease:[0.22,1,0.36,1]}}}
  className={`expanding-panel ${active===i?"is-active":""}`}>
- <Image src={item.image} alt="" fill sizes="(max-width: 767px) 100vw, 65vw" className="expanding-photo" />
+ <Image quality={90} src={item.image} alt="" fill sizes="(max-width: 767px) 100vw, 65vw" className="expanding-photo" />
  <div className="expanding-shade" />
  <button type="button" className="expanding-trigger" aria-expanded={active===i}
  onFocus={()=>setActive(i)} onClick={()=>setActive(i)} aria-label={`Expand ${item.title}`}>

@@ -5,7 +5,7 @@ const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent
 export default function ConsultationExperience({contact=false}:{contact?:boolean}) {
  return <main className="bg-ivory text-charcoal">
  <section className="consultation-hero">
- <Image src="/images/editorial/2.webp" alt="" fill priority sizes="100vw" className="object-cover" />
+ <Image quality={90} src="/images/hd/2.webp" alt="" fill priority sizes="100vw" className="object-cover" />
  <div className="absolute inset-0 bg-charcoal/75" />
  <div className="consultation-layout">
  <div className="consultation-intro"><p className="editorial-label text-champagne">Aura Glyde · Design studio</p>

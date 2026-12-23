@@ -1,0 +1,18 @@
+export const solutions = [
+ {slug:"residential",title:"Residential Solutions",image:"1",intro:"Layered window furnishings that bring warmth, privacy and balanced daylight into the home.",details:"From a quiet bedroom to a sun-filled living room, we tailor the fabric, fit and control to the way each space is used.",features:["Room-by-room light control","Made-to-measure finishes","Coordinated drapery and shades"]},
+ {slug:"commercial",title:"Commercial Solutions",image:"4",intro:"Considered shading for workplaces, hospitality and welcoming public spaces.",details:"Manage glare across glazed facades while preserving the visual character of a project. Material and control choices can be planned around daily use.",features:["Glare management","Consistent architectural finishes","Practical control options"]},
+ {slug:"smart-home",title:"Smart Home Automation",image:"window-7",intro:"Bring window coverings into the rhythm of your connected home.",details:"Explore motorized operation and scheduled movements that adapt to changing daylight. Compatibility and controls can be discussed during your consultation.",features:["Motorized operation","Scheduled movement","Control integration planning"]},
+ {slug:"light-management",title:"Light Control",image:"window-5",intro:"Shape daylight with the right balance of filtering, shading and openness.",details:"Choose from sheer fabrics, adjustable slats and room-darkening options according to the direction of the window and the atmosphere you want.",features:["Sheer light filtering","Adjustable slat control","Room-darkening options"]},
+ {slug:"privacy",title:"Privacy Solutions",image:"window-6",intro:"Create a more private retreat with beautifully layered window treatments.",details:"Combine soft drapery with a shade or shutter to manage views throughout the day and after sunset.",features:["Layered curtains and shades","Flexible daytime privacy","Bedroom and bathroom planning"]},
+ {slug:"energy",title:"Energy Efficiency",image:"window-4",intro:"Explore shading choices that help moderate sunlight and indoor comfort.",details:"Window orientation, glazing and material all affect performance. We can help compare options suited to your space and climate.",features:["Solar shading options","Insulating shade profiles","Seasonal light planning"]}
+] as const;
+
+export const inspirations = [
+ {slug:"living-room",title:"Living Room",image:"2",intro:"Inviting living spaces with soft layers and beautifully balanced daylight.",details:"Pair full-height curtains with a discreet shade for a room that feels open by day and intimate in the evening."},
+ {slug:"bedroom",title:"Bedroom",image:"window-6",intro:"Quiet bedrooms shaped by soft texture and considered privacy.",details:"A layered treatment can combine a light-filtering curtain with a darker shade for restful mornings."},
+ {slug:"office",title:"Office Spaces",image:"4",intro:"Focused workspaces with comfortable light and restrained finishes.",details:"Adjustable blinds help manage screen glare while keeping the surrounding architecture visible."},
+ {slug:"modern-interiors",title:"Modern Interiors",image:"window-2",intro:"Clean architectural lines warmed by natural materials.",details:"Wood tones and slim profiles complement contemporary interiors without competing with their detailing."},
+ {slug:"gallery",title:"Project Gallery",image:"8",intro:"A collection of interior ideas for shaping light at home and at work.",details:"Explore the relationship between window scale, fabric texture and the mood of a room. Each project begins with its own set of requirements."}
+] as const;
+
+export const editorialImage = (name:string) => `/images/hd/${name}.webp`;

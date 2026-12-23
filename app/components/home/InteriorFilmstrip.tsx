@@ -10,7 +10,10 @@ const studies=[
  {image:8,title:"Quiet bedrooms"},
  {image:4,title:"Material studies"},
  {image:1,title:"Living spaces"},
- {image:7,title:"Modern villas"}
+ {image:7,title:"Modern villas"},
+ {image:"study-38899464",title:"Sunlit living"},
+ {image:"study-35976078",title:"Sheer curtain light"},
+ {image:"study-36197104",title:"Warm shadow patterns"}
 ];
 export default function InteriorFilmstrip() {
  const section=useRef<HTMLElement>(null);
@@ -38,7 +41,7 @@ export default function InteriorFilmstrip() {
  <div ref={viewport} className="filmstrip-viewport" tabIndex={pinned?undefined:0} aria-label="Interior photography gallery">
  <motion.div ref={track} className="filmstrip-track" style={{x:pinned?x:0}}>
  {studies.map(study=><figure key={study.title}>
- <div className="filmstrip-image"><Image src={`/images/editorial/${study.image}.webp`} alt={study.title} fill sizes="(max-width: 1023px) 75vw, 36vw" className="object-cover" /></div>
+ <div className="filmstrip-image"><Image quality={90} src={`/images/hd/${study.image}.webp`} alt={study.title} fill sizes="(max-width: 1023px) 75vw, 36vw" className="object-cover" /></div>
  <figcaption>{study.title}</figcaption></figure>)}
  </motion.div></div>
  <div className="filmstrip-wordmark" aria-hidden="true"><motion.div style={{x:pinned?typeX:0}}>AURA GLYDE · AURA GLYDE ·</motion.div></div>

@@ -76,8 +76,8 @@ export default function Hero() {
               }
         }
       >
-        <Image
-          src="/images/image_1 banner.jpg"
+        <Image quality={90} 
+          src="/images/hd/1.webp"
           alt="Luxury interior with floor-to-ceiling windows and premium curtains"
           fill
           priority

@@ -28,7 +28,7 @@ export default function Collections() {
               className="group relative block overflow-hidden"
             >
               <div className="aspect-[4/5] relative overflow-hidden bg-sand/30 mb-4">
-                <Image
+                <Image quality={90} 
                   src={collection.image}
                   alt={collection.name}
                   fill

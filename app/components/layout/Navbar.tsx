@@ -45,7 +45,7 @@ export default function Navbar() {
  return <nav aria-label="Main navigation" onFocusCapture={()=>setNavHidden(false)} className={`site-navigation ${navHidden && !mobile?"nav-hidden":""} fixed inset-x-0 top-0 z-50 px-3 pt-3 md:px-6 md:pt-5 ${home && !scrolled?"nav-over-hero":""}` }>
  <motion.div initial={reduced?false:{y:-16,opacity:0}} animate={{y:0,opacity:1}} transition={{duration:0.65}}
  className={`mx-auto flex max-w-7xl items-center justify-between gap-4 rounded-2xl border px-4 py-3 transition-all transition-[background,box-shadow,border-color] duration-500 md:px-6 ${scrolled?"nav-scrolled border-white/15 bg-charcoal/90 text-white shadow-soft backdrop-blur-xl py-1":home?"border-transparent bg-transparent text-white":"border-sand/70 bg-ivory/95"}`}>
- <Link href="/" onClick={()=>{setActive(null);setMobile(false)}}><Image src="/icons/logo.png" alt="Aura Glyde home" width={672} height={512} priority className="brand-logo" /></Link>
+ <Link href="/" onClick={()=>{setActive(null);setMobile(false)}}><Image quality={90} src="/icons/logo.png" alt="Aura Glyde home" width={672} height={512} priority className="brand-logo" /></Link>
  <div className="hidden items-center gap-5 lg:flex xl:gap-8">
  {links.map((link,i)=><motion.div key={link.href} initial={reduced?false:{opacity:0,y:-7}} animate={{opacity:1,y:0}} transition={{duration:0.5,delay:reduced?0:0.08+i*0.06}} className="relative flex items-center" onMouseEnter={()=>setActive(link.name)} onMouseLeave={()=>setActive(null)}
  onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setActive(null)}}>

@@ -9,12 +9,12 @@ import PhilosophySlider from "@/components/home/PhilosophySlider";
 import InteriorFilmstrip from "@/components/home/InteriorFilmstrip";
 import ExpandingGallery from "@/components/ui/ExpandingGallery";
 
-const image=(n:number)=>`/images/editorial/${n}.webp`;
+const image=(n:number|string)=>`/images/hd/${n}.webp`;
 const collections=[
- ["Roller Blinds","/products/roller-blinds",1],["Roman Shades","/products/roman-blinds",2],
- ["Venetian Blinds","/products/venetian-blinds",3],["Wooden Blinds","/products/wooden-blinds",4],
- ["Premium Drapery","/products/curtains",5],["Window Shutters","/products/shutters",6],
- ["Motorized Solutions","/products/motorized-blinds",7]
+ ["Roller Blinds","/products/roller-blinds","window-1"],["Roman Shades","/products/roman-blinds","window-5"],
+ ["Venetian Blinds","/products/venetian-blinds","window-3"],["Wooden Blinds","/products/wooden-blinds","window-2"],
+ ["Premium Drapery","/products/curtains","window-6"],["Window Shutters","/products/shutters","window-4"],
+ ["Motorized Solutions","/products/motorized-blinds","window-7"]
 ] as const;
 
 const features=[
@@ -32,9 +32,9 @@ function Reveal({children,delay=0,className=""}:{children:React.ReactNode;delay?
  return <motion.div className={className} initial={reduced?false:{opacity:0,y:34}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:0.12}} transition={{duration:reduced?0:0.85,delay:reduced?0:delay,ease:[0.23,1,0.32,1]}}>{children}</motion.div>;
 }
 function Label({children}:{children:React.ReactNode}) { return <p className="editorial-label">{children}</p>; }
-function Photo({n,alt,className="",priority=false}:{n:number;alt:string;className?:string;priority?:boolean}) {
+function Photo({n,alt,className="",priority=false}:{n:number|string;alt:string;className?:string;priority?:boolean}) {
  const reduced=useReducedMotion();
- const photo=<Image src={image(n)} alt={alt} fill priority={priority} sizes="(max-width: 768px) 100vw, 65vw" className={`editorial-photo ${className}`} />;
+ const photo=<Image quality={90} src={image(n)} alt={alt} fill priority={priority} sizes={priority?"100vw":"(max-width: 768px) 100vw, 65vw"} className={`editorial-photo ${className}`} />;
  return priority ? photo : <motion.div className="absolute inset-0" initial={reduced?false:{clipPath:"inset(0 0 8% 0)",opacity:0.85}} whileInView={{clipPath:"inset(0 0 0% 0)",opacity:1}} viewport={{once:true,amount:0.15}} transition={{duration:reduced?0:1.1,ease:[0.23,1,0.32,1]}}>{photo}</motion.div>;
 }
 function Action({href,children,light=false}:{href:string;children:React.ReactNode;light?:boolean}) {
@@ -149,20 +149,12 @@ function Process() {
  <div className="process-track">{steps.map(([title,desc],i)=><Reveal key={title} delay={i*0.12} className="process-step"><span>0{i+1}</span><h3>{title}</h3><p>{desc}</p></Reveal>)}</div>
  </section>;
 }
-function Testimonials() {
- const [index,setIndex]=useState(0);
- const quotes=["A beautifully considered space begins with light.","The right window treatment brings warmth and balance to a room.","Thoughtful automation makes everyday living feel effortless."];
- return <section className="showroom-section quote-section"><Reveal><Label>Design perspectives</Label>
- <blockquote key={index}>“{quotes[index]}”</blockquote><p className="editorial-label">Editorial placeholder · {index+1} / {quotes.length}</p>
- <div className="mt-6 flex gap-3"><button aria-label="Previous quote" onClick={()=>setIndex((index+quotes.length-1)%quotes.length)}>←</button><button aria-label="Next quote" onClick={()=>setIndex((index+1)%quotes.length)}>→</button></div>
- </Reveal></section>;
-}
 function FinalCTA() {
- return <section className="final-cta"><Reveal><Label>Begin your project</Label><h2>A More Beautiful Way to Live.</h2>
+ return <section className="final-cta home-image-cta"><div className="home-cta-image"><Image quality={90} src="/images/hd/window-7.webp" alt="" fill sizes="100vw" /></div><Reveal className="home-cta-content"><Label>Begin your project</Label><h2>A More Beautiful Way to Live.</h2>
  <p>Let’s create spaces that reflect your style and elevate everyday living.</p><Action href="/consultation" light>Book a consultation</Action></Reveal></section>;
 }
 export default function EditorialHome() {
  const {scrollYProgress}=useScroll();const reduced=useReducedMotion();
  return <div className="showroom"><motion.div aria-hidden className="scroll-progress" style={{scaleX:reduced?0:scrollYProgress}} />
- <Hero/><SpaceExperience/><Philosophy/><CollectionShowcase/><SmartLivingSequence/><InteriorFilmstrip/><Purpose/><Process/><Testimonials/><FinalCTA/></div>;
+ <Hero/><SpaceExperience/><Philosophy/><CollectionShowcase/><SmartLivingSequence/><Purpose/><Process/><InteriorFilmstrip/><FinalCTA/></div>;
 }

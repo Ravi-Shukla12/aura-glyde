@@ -11,8 +11,8 @@ export default function MotorizedBlindsPage() {
       category={{
         name: "Motorized Blinds",
         description: "Intelligent automation at your fingertips.",
-        image: "/images/image_3.jpg",
-        heroImage: "/images/image_3.jpg",
+        image: "/images/hd/window-7.webp",
+        heroImage: "/images/hd/window-7.webp",
       }}
       features={[
         { title: "Smart Home Integration", description: "Compatible with leading smart home platforms including Apple HomeKit, Google Assistant, and Amazon Alexa." },

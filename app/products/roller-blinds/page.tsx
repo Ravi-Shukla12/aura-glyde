@@ -11,8 +11,8 @@ export default function RollerBlindsPage() {
       category={{
         name: "Roller Blinds",
         description: "Sleek Lines. Effortless Light Control.",
-        image: "/images/image_2.jpg",
-        heroImage: "/images/image_2.jpg",
+        image: "/images/hd/window-1.webp",
+        heroImage: "/images/hd/window-1.webp",
       }}
       features={[
         { title: "Minimalist Profile", description: "A clean, unobtrusive silhouette that complements any architectural style." },

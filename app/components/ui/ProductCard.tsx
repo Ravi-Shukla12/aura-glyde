@@ -25,7 +25,7 @@ export function ProductCard({ name, description, image, href }: ProductCardProps
         transition={{ duration: 0.7, ease: [0.23, 1, 0.32, 1] }}
         className="aspect-[4/5] relative overflow-hidden bg-sand/20"
       >
-        <Image
+        <Image quality={90} 
           src={image}
           alt={name}
           fill
@@ -76,7 +76,7 @@ export function SimpleProductCard({
       )}
     >
       <div className="aspect-[4/3] relative overflow-hidden bg-sand/20 mb-4">
-        <Image
+        <Image quality={90} 
           src={image}
           alt={name}
           fill

@@ -11,7 +11,7 @@ export default function Hero() {
  return <section ref={ref} className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-charcoal text-white">
  <motion.div className="absolute inset-0" style={{y:reduced?0:y}}>
  <motion.div className="absolute inset-0" initial={{scale:reduced?1:1.08}} animate={{scale:1}} transition={{duration:reduced?0:18,ease:"easeOut"}}>
- <Image src="/images/image_1 banner.jpg" alt="Luxury interior with floor-to-ceiling windows" fill priority sizes="100vw" className="object-cover" />
+ <Image quality={90} src="/images/hd/1.webp" alt="Luxury interior with floor-to-ceiling windows" fill priority sizes="100vw" className="object-cover" />
  </motion.div></motion.div>
  <div className="absolute inset-0 bg-gradient-to-r from-charcoal/80 via-charcoal/40 to-charcoal/10" />
  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 to-transparent" />

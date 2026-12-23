@@ -11,8 +11,8 @@ export default function CurtainsPage() {
       category={{
         name: "Premium Curtains",
         description: "Luxurious drapery for grand, living spaces.",
-        image: "/images/image_1 banner.jpg",
-        heroImage: "/images/image_1 banner.jpg",
+        image: "/images/hd/window-6.webp",
+        heroImage: "/images/hd/window-6.webp",
       }}
       features={[
         { title: "Luxurious Fabrics", description: "An extensive range of premium textiles and colours from leading mills." },

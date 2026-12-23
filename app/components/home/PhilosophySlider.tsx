@@ -14,7 +14,7 @@ export default function PhilosophySlider() {
  return <div className="photo-frame philosophy-slide-frame">
  <AnimatePresence initial={false}>
  <motion.div key={index} className="absolute inset-0" initial={reduced?false:{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} transition={{duration:reduced?0:0.55}}>
- <Image src={`/images/editorial/${slides[index]}.webp`} alt="Architectural interior in natural light" fill sizes="(max-width: 767px) 100vw, 42vw" className="object-cover" />
+ <Image quality={90} src={`/images/hd/${slides[index]}.webp`} alt="Architectural interior in natural light" fill sizes="(max-width: 767px) 100vw, 42vw" className="object-cover" />
  </motion.div></AnimatePresence>
  </div>;
 }

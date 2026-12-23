@@ -11,8 +11,8 @@ export default function WoodenBlindsPage() {
       category={{
         name: "Wooden Blinds",
         description: "Natural Warmth. Organic Texture.",
-        image: "/images/image_2.jpg",
-        heroImage: "/images/image_2.jpg",
+        image: "/images/hd/window-2.webp",
+        heroImage: "/images/hd/window-2.webp",
       }}
       features={[
         { title: "Sustainably Sourced", description: "Responsibly harvested hardwoods with beautiful natural grain." },

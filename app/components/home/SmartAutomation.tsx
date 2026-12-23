@@ -57,8 +57,8 @@ export default function SmartAutomation() {
 
           <div className="relative hidden lg:block">
             <div className="aspect-[4/5] overflow-hidden bg-sand/30 rounded-xl shadow-lg">
-              <Image
-                src="/images/image_3.jpg"
+              <Image quality={90} 
+                src="/images/hd/3.webp"
                 alt="Smart motorized blinds in a luxury interior"
                 fill
                 className="object-cover object-center hover:scale-105 transition-transform duration-700 ease-out"

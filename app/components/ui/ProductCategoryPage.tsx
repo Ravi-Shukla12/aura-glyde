@@ -4,6 +4,7 @@ import { SectionHeading, SectionLabel } from "@/components/ui/SectionHeading";
 import { AnimationWrapper } from "@/components/ui/AnimationWrapper";
 
 import Image from "next/image";
+import { COLLECTIONS } from "@/lib/constants";
 import Link from "next/link";
 
 
@@ -24,17 +25,17 @@ export default function ProductCategoryPage({
     <div className="flex flex-col h-full bg-ivory">
       
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-ivory py-24 md:py-32">
+        <section className="image-hero relative overflow-hidden bg-charcoal py-24 md:py-32">
           <div className="absolute inset-0">
-            <Image
+            <Image quality={90} 
               src={category.heroImage}
               alt={category.name}
               fill
-              className="object-cover object-center opacity-50"
+              className="object-cover object-center"
               sizes="100vw"
               priority={false}
             />
-            <div className="absolute inset-0 bg-charcoal/60" />
+            <div className="absolute inset-0 bg-charcoal/75" />
           </div>
           <div className="relative z-10 max-w-2xl mx-auto px-6 text-center">
             <AnimationWrapper className="mb-8">
@@ -78,7 +79,7 @@ export default function ProductCategoryPage({
 
             <div className="lg:order-1 relative">
               <div className="relative aspect-[4/5] overflow-hidden bg-sand/30 rounded-xl shadow-lg">
-                <Image
+                <Image quality={90} 
                   src={category.image}
                   alt={category.name}
                   fill
@@ -126,8 +127,8 @@ export default function ProductCategoryPage({
                 <AnimationWrapper key={item.name} className="group block">
                   <Link href={item.href} className="block">
                     <div className="aspect-[4/5] relative overflow-hidden bg-sand/30 mb-4 rounded-xl">
-                      <Image
-                        src={category.image}
+                      <Image quality={90} 
+                        src={COLLECTIONS.find(c=>c.href===item.href)?.image ?? category.image}
                         alt={item.name}
                         fill
                         className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -147,7 +148,7 @@ export default function ProductCategoryPage({
 
         <section className="relative bg-charcoal py-20 md:py-28 text-center overflow-hidden">
           <div className="absolute inset-0">
-            <Image
+            <Image quality={90} 
               src={category.heroImage}
               alt="Interior background"
               fill
@@ -156,7 +157,7 @@ export default function ProductCategoryPage({
               priority={false}
             />
           </div>
-          <div className="relative z-10 max-w-2xl mx-auto px-6">
+          <div className="image-hero relative z-10 max-w-2xl mx-auto px-6">
             <AnimationWrapper className="mb-8">
               <SectionLabel text="Ready to Begin?" />
             </AnimationWrapper>

@@ -10,8 +10,8 @@ export default function ConsultationCTA() {
   return (
     <section className="relative overflow-hidden bg-ivory py-24 md:py-32 border-t border-sand/50">
       <div className="absolute inset-0">
-        <Image
-          src="/images/image_3.jpg"
+        <Image quality={90} 
+          src="/images/hd/3.webp"
           alt="Luxury interior background for consultation CTA"
           fill
           className="object-cover object-center opacity-40"

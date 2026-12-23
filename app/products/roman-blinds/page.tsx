@@ -11,8 +11,8 @@ export default function RomanBlindsPage() {
       category={{
         name: "Roman Blinds",
         description: "Soft Folds. Timeless Silhouettes.",
-        image: "/images/image_3.jpg",
-        heroImage: "/images/image_3.jpg",
+        image: "/images/hd/window-5.webp",
+        heroImage: "/images/hd/window-5.webp",
       }}
       features={[
         { title: "Elegant Drapery", description: "Soft fabric folds that add warmth and texture to any window." },

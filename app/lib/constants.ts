@@ -52,22 +52,22 @@ export const BRAND_VALUES = [
 ] as const;
 
 export const COLLECTIONS = [
-  { name: "Roller Blinds", href: "/products/roller-blinds", description: "Sleek, minimalist lines for contemporary interiors.", image: "/images/image_2.jpg" },
-  { name: "Roman Blinds", href: "/products/roman-blinds", description: "Soft folds of fabric in timeless silhouettes.", image: "/images/image_3.jpg" },
-  { name: "Venetian Blinds", href: "/products/venetian-blinds", description: "Precise light control with enduring elegance.", image: "/images/image_1 banner.jpg" },
-  { name: "Wooden Blinds", href: "/products/wooden-blinds", description: "Natural warmth and rich, organic texture.", image: "/images/image_2.jpg" },
-  { name: "Cellular Shades", href: "/products/cellular-shades", description: "Energy-efficient comfort in a refined profile.", image: "/images/image_3.jpg" },
-  { name: "Premium Curtains", href: "/products/curtains", description: "Luxurious drapery for grand, living spaces.", image: "/images/image_1 banner.jpg" },
-  { name: "Window Shutters", href: "/products/shutters", description: "Architectural presence with lasting substance.", image: "/images/image_2.jpg" },
-  { name: "Motorized Blinds", href: "/products/motorized-blinds", description: "Intelligent automation at your fingertips.", image: "/images/image_3.jpg" },
+  { name: "Roller Blinds", href: "/products/roller-blinds", description: "Sleek, minimalist lines for contemporary interiors.", image: "/images/hd/window-1.webp" },
+  { name: "Roman Blinds", href: "/products/roman-blinds", description: "Soft folds of fabric in timeless silhouettes.", image: "/images/hd/window-5.webp" },
+  { name: "Venetian Blinds", href: "/products/venetian-blinds", description: "Precise light control with enduring elegance.", image: "/images/hd/window-3.webp" },
+  { name: "Wooden Blinds", href: "/products/wooden-blinds", description: "Natural warmth and rich, organic texture.", image: "/images/hd/window-2.webp" },
+  { name: "Cellular Shades", href: "/products/cellular-shades", description: "Energy-efficient comfort in a refined profile.", image: "/images/hd/window-8.webp" },
+  { name: "Premium Curtains", href: "/products/curtains", description: "Luxurious drapery for grand, living spaces.", image: "/images/hd/window-6.webp" },
+  { name: "Window Shutters", href: "/products/shutters", description: "Architectural presence with lasting substance.", image: "/images/hd/window-4.webp" },
+  { name: "Motorized Blinds", href: "/products/motorized-blinds", description: "Intelligent automation at your fingertips.", image: "/images/hd/window-7.webp" },
 ] as const;
 
 export const SMART_FEATURES = ["Remote Control", "Smart Home Integration", "Scheduled Automation", "Effortless Operation"] as const;
 
 export const DESIGN_SPACES = [
-  { title: "Residential Interiors", description: "Tailored window solutions for the modern home.", image: "/images/image_1 banner.jpg" },
-  { title: "Modern Workspaces", description: "Light, privacy and focus for professional environments.", image: "/images/image_2.jpg" },
-  { title: "Luxury Hospitality", description: "Elegant coverings for hotels and refined interiors.", image: "/images/image_3.jpg" },
+  { title: "Residential Interiors", description: "Tailored window solutions for the modern home.", image: "/images/hd/1.webp" },
+  { title: "Modern Workspaces", description: "Light, privacy and focus for professional environments.", image: "/images/hd/2.webp" },
+  { title: "Luxury Hospitality", description: "Elegant coverings for hotels and refined interiors.", image: "/images/hd/3.webp" },
 ] as const;
 
 export const WHY_FEATURES = [

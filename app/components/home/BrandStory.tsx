@@ -34,8 +34,8 @@ export default function BrandStory() {
 
           <div className="hidden lg:block relative">
             <div className="aspect-[4/5] overflow-hidden bg-sand/30 rounded-xl shadow-lg">
-              <Image
-                src="/images/image_2.jpg"
+              <Image quality={90} 
+                src="/images/hd/2.webp"
                 alt="Architectural interior photography for brand story"
                 fill
                 className="object-cover object-center hover:scale-105 transition-transform duration-700 ease-out"

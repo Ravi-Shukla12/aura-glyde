@@ -11,8 +11,8 @@ export default function CellularShadesPage() {
       category={{
         name: "Cellular Shades",
         description: "Energy Efficiency. Refined Profile.",
-        image: "/images/image_3.jpg",
-        heroImage: "/images/image_3.jpg",
+        image: "/images/hd/window-8.webp",
+        heroImage: "/images/hd/window-8.webp",
       }}
       features={[
         { title: "Honeycomb Structure", description: "Cellular design traps air for superior insulation and energy savings." },

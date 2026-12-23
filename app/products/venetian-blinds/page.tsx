@@ -11,8 +11,8 @@ export default function VenetianBlindsPage() {
       category={{
         name: "Venetian Blinds",
         description: "Precise Control. Enduring Elegance.",
-        image: "/images/image_1 banner.jpg",
-        heroImage: "/images/image_1 banner.jpg",
+        image: "/images/hd/window-3.webp",
+        heroImage: "/images/hd/window-3.webp",
       }}
       features={[
         { title: "Adjustable Slats", description: "Tilt slats to direct light exactly where you want it." },

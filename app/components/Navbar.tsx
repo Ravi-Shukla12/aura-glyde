@@ -38,7 +38,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-2">
-            <Image
+            <Image quality={90} 
               src="/icons/logo.png"
               alt="Aura Glyde logo"
               width={130}

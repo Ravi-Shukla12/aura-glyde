@@ -8,12 +8,12 @@ import { SectionHeading, SectionLabel } from "@/components/ui/SectionHeading";
 import { AnimationWrapper } from "@/components/ui/AnimationWrapper";
 
 const GALLERY_IMAGES = [
-  "/images/image_2.jpg",
-  "/images/image_3.jpg",
-  "/images/image_1 banner.jpg",
-  "/images/image_2.jpg",
-  "/images/image_3.jpg",
-  "/images/image_1 banner.jpg",
+  "/images/hd/2.webp",
+  "/images/hd/3.webp",
+  "/images/hd/1.webp",
+  "/images/hd/2.webp",
+  "/images/hd/3.webp",
+  "/images/hd/1.webp",
 ];
 
 export default function InspirationGallery() {
@@ -38,7 +38,7 @@ export default function InspirationGallery() {
             >
               <Link href="/inspiration" className="block">
                 <div className="aspect-[4/5] relative overflow-hidden bg-sand/30">
-                  <Image
+                  <Image quality={90} 
                     src={GALLERY_IMAGES[i % GALLERY_IMAGES.length]}
                     alt={item}
                     fill

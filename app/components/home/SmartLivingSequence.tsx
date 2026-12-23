@@ -24,7 +24,7 @@ export default function SmartLivingSequence() {
  return <section className="smart-fixed-section">
  {reduced ? <div className="smart-fixed-static">
  <header><p className="editorial-label">Intelligence meets design</p><h2>Comfort, Controlled Beautifully.</h2></header>
- {scenes.map(scene=><article key={scene.title}><Image src={`/images/editorial/${scene.image}.webp`} alt="" width={1000} height={650} /><h3>{scene.title}</h3><p>{scene.copy}</p></article>)}
+ {scenes.map(scene=><article key={scene.title}><Image quality={90} src={`/images/hd/${scene.image}.webp`} alt="" width={1000} height={650} /><h3>{scene.title}</h3><p>{scene.copy}</p></article>)}
  </div> : <div ref={ref} className="smart-fixed-scroll"><div className="smart-fixed-stage">
  <div className="smart-fixed-left">
  <header><p className="editorial-label">Intelligence meets design</p><h2>Comfort, Controlled Beautifully.</h2></header>
@@ -36,7 +36,7 @@ export default function SmartLivingSequence() {
  </div>
  <div className="smart-fixed-image">
  <motion.div key={active} className="absolute inset-0" initial={{clipPath:direction>0?"inset(6% 0 0 0)":"inset(0 0 6% 0)",scale:1.025}} animate={{clipPath:"inset(0 0 0 0)",scale:1}} transition={{duration:0.3,ease:[0.23,1,0.32,1]}}>
- <Image src={`/images/editorial/${scenes[active].image}.webp`} alt={scenes[active].title+" interior inspiration"} fill loading="eager" sizes="(max-width: 767px) 100vw, 50vw" className="object-cover" />
+ <Image quality={90} src={`/images/hd/${scenes[active].image}.webp`} alt={scenes[active].title+" interior inspiration"} fill loading="eager" sizes="(max-width: 767px) 100vw, 50vw" className="object-cover" />
  </motion.div></div>
  </div></div>}
  <div className="smart-split-link"><Link href="/products/motorized-blinds" className="editorial-action">Explore smart living <span aria-hidden>↗</span></Link></div>
